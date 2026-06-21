@@ -1,0 +1,20 @@
+{
+  "name": "playwright-typescript-hybrid-framework",
+  "version": "1.0.0",
+  "description": "Hybrid UI & API Automation Framework using Playwright & TypeScript",
+  "scripts": {
+    "test:ui": "npx playwright test --project=chromium",
+    "test:api": "npx playwright test --project=api",
+    "test:all": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^26.0.0",
+    "typescript": "^5.0.0"
+  }
+}
